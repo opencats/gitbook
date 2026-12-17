@@ -73,6 +73,6 @@ Open your browser at:
 http://localhost/opencats/
 ```
 
-If an `INSTALL_BLOCK` file exists before first install, remove it so the installer can start. After installation, confirm `INSTALL_BLOCK` exists again so the installer is not left exposed.
+Keep access restricted to trusted administrators during setup. If an `INSTALL_BLOCK` file exists before first install, remove it so the installer can start. After installation, confirm `INSTALL_BLOCK` exists again so the installer is not left exposed.
 
 Continue to [Run the Installer](run-the-installer.md).

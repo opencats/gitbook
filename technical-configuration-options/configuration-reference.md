@@ -30,7 +30,7 @@ Use `sql` for normal OpenCATS-managed users. Use LDAP modes only after configuri
 | `HTML2TEXT_PATH` | Path to `html2text`. |
 | `UNRTF_PATH` | Path to `unrtf`. |
 
-Parser utilities are optional for installation but useful for resume text extraction and search.
+Parser utilities are optional for installation but useful for resume text extraction and search. Set custom paths in `config.php` on the server using trusted executables. The installer can enable or disable configured utilities.
 
 ## Runtime paths
 
@@ -66,7 +66,7 @@ Leave Sphinx disabled unless you have installed and configured Sphinx.
 | Setting | Purpose |
 | --- | --- |
 | `MAIL_MAILER` | Mail method: `0` disabled, `1` PHP mail, `2` Sendmail, `3` SMTP. |
-| `MAIL_SENDMAIL_PATH` | Sendmail binary path when using Sendmail. |
+| `MAIL_SENDMAIL_PATH` | Single trusted Sendmail executable path when using Sendmail. |
 | `MAIL_SMTP_HOST` | SMTP server host. |
 | `MAIL_SMTP_PORT` | SMTP server port. |
 | `MAIL_SMTP_AUTH` | Whether SMTP authentication is required. |

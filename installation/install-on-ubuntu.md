@@ -1,6 +1,6 @@
 # Install on Ubuntu
 
-These instructions describe a Linux/Apache/MariaDB/PHP installation path for OpenCATS 0.12.0. Commands may need small adjustments for your Ubuntu release and package repositories.
+These instructions describe a Linux/Apache/MariaDB/PHP installation path for OpenCATS 0.13.1. Commands may need small adjustments for your Ubuntu release and package repositories.
 
 ## Install MariaDB and Apache
 
@@ -14,7 +14,7 @@ MariaDB is the documented database family for OpenCATS. Current CI Docker tests 
 
 ## Install PHP 8.4 and extensions
 
-OpenCATS 0.12.0 requires PHP 8.4.1 or later within PHP 8. Project CI tests PHP 8.4.27 and PHP 8.5.12. If your Ubuntu release does not provide PHP 8.4 packages directly, use a trusted package source such as the Ondrej Surý PHP PPA.
+OpenCATS 0.13.1 requires PHP 8.4.1 or later within PHP 8. Project CI tests PHP 8.4.27 and PHP 8.5.12. If your Ubuntu release does not provide PHP 8.4 packages directly, use a trusted package source such as the Ondrej Surý PHP PPA.
 
 ```bash
 sudo add-apt-repository ppa:ondrej/php
@@ -60,15 +60,7 @@ These database credentials are separate from your OpenCATS application login.
 
 ## Download OpenCATS
 
-Download the latest prepared **full** release archive from [GitHub Releases](https://github.com/opencats/OpenCATS/releases). For OpenCATS 0.12.0:
-
-```bash
-cd /var/www/html
-sudo wget https://github.com/opencats/OpenCATS/releases/download/v0.12.0/opencats-v0.12.0-full.zip
-sudo unzip opencats-v0.12.0-full.zip -d opencats
-```
-
-The full release archive includes production Composer dependencies. If a future release asset name differs, use the exact filename shown on GitHub Releases.
+Download the prepared **full** ZIP archive from the [OpenCATS 0.13.1 release](https://github.com/opencats/OpenCATS/releases/tag/v0.13.1). Use the exact asset filename shown on the release page. Copy it to `/var/www/html`, then extract it into the new OpenCATS installation directory. The full release archive includes production Composer dependencies.
 
 ## Installing from source instead
 
@@ -97,7 +89,7 @@ If you restore from a GUI backup file, also create and make a `restore/` directo
 
 ## Start the installer
 
-Open your browser at your OpenCATS URL, for example:
+Keep the new installation restricted to trusted administrators until setup is complete. Open your browser at your OpenCATS URL, for example:
 
 ```text
 http://your-server/opencats/

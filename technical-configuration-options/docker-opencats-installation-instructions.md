@@ -12,7 +12,7 @@ The repository Docker Compose setup starts these services:
 * `opencats_mariadb`: MariaDB database container.
 * `opencats_phpmyadmin`: phpMyAdmin container exposed on port `8080`.
 
-The PHP image defaults to **PHP 8.4.27 FPM Alpine**. The 0.12.0 CI matrix also uses **PHP 8.5.12**. The image installs OpenCATS runtime tools and extensions including document parser utilities, `mysqli`, `gd`, `soap`, `zip`, `ldap`, and `mbstring`.
+The PHP image defaults to **PHP 8.4.27 FPM Alpine**. The 0.13.1 CI matrix also uses **PHP 8.5.12**. The image installs OpenCATS runtime tools and extensions including document parser utilities, `mysqli`, `gd`, `soap`, `zip`, `ldap`, and `mbstring`.
 
 ## Default development credentials
 

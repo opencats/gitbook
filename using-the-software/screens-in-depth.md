@@ -2,7 +2,7 @@
 
 [Using the software](README.md)
 
-This page describes the main screens in OpenCATS 0.12.0. Bootstrap layouts adapt to screen width; use the control labels rather than older descriptions of colours or positions. Available actions also depend on your permissions.
+This page describes the main screens in OpenCATS 0.13.1. Bootstrap layouts adapt to screen width; use the control labels rather than older descriptions of colours or positions. Available actions also depend on your permissions.
 
 ### OpenCATS dashboard/home screen
 
@@ -89,7 +89,7 @@ Depending on access level, the `Action` control offers different candidate actio
 * **Add to List:** Add to a hotlist
 * **Add To Pipeline:** Add to a job order pipeline
 * **Send E-Mail:** Means type your own email to candidate(s) or use an OpenCATS template.
-* **Export:** Export selected candidates to a CSV file. CSV exports through the export module require Site Administrator access in 0.12.0; ordinary recruiter accounts do not have this action.
+* **Export:** Export selected candidates to a CSV file. CSV exports through the export module require Site Administrator access in 0.13.1; ordinary recruiter accounts do not have this action.
 
 CSV export actions described above use the administrator-only export module. Adding records to a list or pipeline remains subject to the relevant module permissions.
 

@@ -29,7 +29,7 @@ define('MAIL_SMTP_PASS', 'strong-password');
 define('MAIL_SMTP_SECURE', 'tls');
 ```
 
-For Sendmail, configure:
+For Sendmail, configure a single trusted executable path in the server's `config.php`:
 
 ```php
 define('MAIL_MAILER', 2);

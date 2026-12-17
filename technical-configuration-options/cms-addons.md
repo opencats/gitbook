@@ -1,6 +1,6 @@
 # CMS addons
 
-These are historical third-party integrations, not components tested with OpenCATS 0.12.0. Check their maintenance status and compatibility before deployment. For the bundled public job board, use the Career Portal and review the [security guidance](security.md#career-portal-authentication).
+These are historical third-party integrations, not components tested with OpenCATS 0.13.1. Check their maintenance status and compatibility before deployment. For the bundled public job board, use the Career Portal and review the [security guidance](security.md#career-portal-authentication).
 
 Front-ends for popular CMS include:
 
