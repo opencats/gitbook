@@ -6,11 +6,11 @@ cover: .gitbook/assets/opencats-logo.svg
 coverY: -19.322916666666668
 ---
 
-# Current release: 0.12.0
+# Current release: 0.13.1
 
 ## Release information
 
-The current OpenCATS application release documented here is **0.12.0**. The latest release packages are published at [https://github.com/opencats/OpenCATS/releases](https://github.com/opencats/OpenCATS/releases).
+The current OpenCATS application release documented here is **0.13.1**, a security maintenance release. Download the prepared release packages and read the [0.13.1 release notes](https://github.com/opencats/OpenCATS/releases/tag/v0.13.1). Users of earlier versions are encouraged to upgrade promptly.
 
 ## Supported platform baseline
 
@@ -22,7 +22,11 @@ The main runtime dependencies are PHP, MariaDB, a web server, and the PHP extens
 
 The Composer minimum is a compatibility requirement, not a security recommendation. Use a currently patched PHP 8.4 or 8.5 runtime, including your distribution's security fixes. Updating OpenCATS does not update PHP on the server.
 
-## What changed in 0.12.0?
+## What's new in 0.13.1?
+
+This release includes security and maintenance improvements to candidate information access, output handling, exports, document storage and installation/maintenance workflows. Review the [upgrade notes](technical-configuration-options/opencats-backup-restore-and-upgrade-instructions-this-section-incomplete.md#upgrading-to-0131) before deploying. Refer to the [published security advisories](https://github.com/opencats/OpenCATS/security/advisories) for further information.
+
+## Changes introduced in 0.12.0
 
 * Bootstrap 5.3 styling across the main application, login, installer and public Career Portal.
 * Locally bundled SunEditor replaces CKEditor; Chart.js replaces Artichow, with accessible tables for chart values.
@@ -30,7 +34,7 @@ The Composer minimum is a compatibility requirement, not a security recommendati
 * Stronger permission checks, administrator-only CSV exports, and mandatory default administrator password changes.
 * Career Portal CAPTCHA and server-side candidate sessions replace persistent candidate authentication cookies.
 
-Read the [0.12.0 release notes](https://github.com/opencats/OpenCATS/releases/tag/v0.12.0), [current user guidance](using-the-software/README.md), and [upgrade notes](technical-configuration-options/opencats-backup-restore-and-upgrade-instructions-this-section-incomplete.md#upgrading-to-0120) before deploying.
+See the [0.12.0 release notes](https://github.com/opencats/OpenCATS/releases/tag/v0.12.0) for historical details and the [current user guidance](using-the-software/README.md) for day-to-day workflows.
 
 ## Which package should I install?
 
