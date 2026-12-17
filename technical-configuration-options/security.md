@@ -10,13 +10,13 @@ Do not send vulnerability reports by email or through public issues, discussions
 
 ## Application and PHP updates
 
-Install OpenCATS 0.12.0 and keep PHP and server packages patched separately. The 0.12.0 test images use PHP 8.4.27 and 8.5.12. Installing an OpenCATS archive does not update the host PHP runtime.
+Install the current [OpenCATS 0.13.1 release](https://github.com/opencats/OpenCATS/releases/tag/v0.13.1) and keep PHP and server packages patched separately. The 0.13.1 test images use PHP 8.4.27 and 8.5.12. Installing an OpenCATS archive does not update the host PHP runtime.
 
 ## Career Portal authentication
 
 Career Portal and candidate registration are disabled by default. If enabled, returning-candidate verification requires CAPTCHA and a currently public, visible vacancy. Candidate identity is stored server-side in the PHP session. Persistent “Remember my information” authentication cookies are no longer used. Remove obsolete remember-me wording from custom registration templates.
 
-For a public deployment, consider throttling candidate authentication at the web server or reverse proxy. OpenCATS 0.12.0 does not implement application-level rate limiting. Rules must cover both the main and `careers/index.php` entry points and POST routing, not just a query-string match. See the [deployment guidance](https://github.com/opencats/OpenCATS/blob/v0.12.0/docs/career-portal-authentication.md) for details and limitations.
+For a public deployment, consider throttling candidate authentication at the web server or reverse proxy. OpenCATS does not implement application-level rate limiting. Rules must cover both the main and `careers/index.php` entry points and POST routing, not just a query-string match. See the [deployment guidance](https://github.com/opencats/OpenCATS/blob/v0.12.0/docs/career-portal-authentication.md) for details and limitations.
 
 ## Authorization changes
 
@@ -40,11 +40,11 @@ OpenCATS applies server-side upload extension validation. Current allowed upload
 bmp, csv, doc, docx, heic, jpeg, jpg, msg, odg, odt, pages, pdf, png, ppt, pptx, rtf, tiff, wpd, wps, xls, xlsx, xps
 ```
 
-This validation is not a replacement for web server hardening. Configure Apache or Nginx so uploaded files cannot execute as scripts, and review [Vital Security: Restrict access to upload folders (.htaccess)](vital-security-restrict-access-to-upload-folders-.htaccess.md).
+This validation is not a replacement for web server hardening. Configure Apache or Nginx to deny direct HTTP access to both attachment and upload directories, and review [Vital Security: Restrict access to upload folders (.htaccess)](vital-security-restrict-access-to-upload-folders-.htaccess.md).
 
 ## Installer protection
 
-OpenCATS runs the installer when `INSTALL_BLOCK` is missing. Remove `INSTALL_BLOCK` only when intentionally installing or upgrading, and confirm it exists again afterward.
+Restrict access to the application during initial setup and maintenance. Keep `INSTALL_BLOCK` in place after installation and use the authorised administrator maintenance workflow. Configure custom executable paths on the server using trusted executables and directories.
 
 ## Composer and dependencies
 
@@ -64,7 +64,7 @@ Before exposing OpenCATS to users:
 * Use strong unique MariaDB credentials.
 * Do not expose phpMyAdmin publicly.
 * Ensure `attachments/`, `upload/`, and `temp/` are writable only as needed.
-* Prevent script execution from upload and attachment directories.
+* Deny direct HTTP access to upload and attachment storage, including any aliases.
 * Keep `INSTALL_BLOCK` in place after installation.
 * Keep `config.php` out of public repositories and backups with weak access controls.
 * Back up MariaDB and `attachments/` regularly and test restores.
