@@ -2,7 +2,7 @@
 
 OpenCATS uses access-control checks around modules, actions, settings pages, imports, and AJAX behavior. Recent security work tightened authorization checks for module actions and AJAX endpoints, so custom code should not assume that a reachable URL is permission-free.
 
-## OpenCATS 0.12.0 changes
+## Current access control guidance
 
 CSV exports through the export module require Site Administrator access, including candidate exports. Recruiters with ordinary add/edit/delete access should not expect the export action to be available.
 
