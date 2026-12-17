@@ -1,10 +1,10 @@
 # Using the software
 
-This guide covers the released OpenCATS 0.12.0 workflows. The interface now uses Bootstrap 5.3; the core Company, Contact, Job Order, Candidate, Activity and Calendar records remain familiar.
+This guide covers the released OpenCATS 0.13.1 workflows. The interface now uses Bootstrap 5.3; the core Company, Contact, Job Order, Candidate, Activity and Calendar records remain familiar.
 
 Start with [Companies, contacts, job orders, and candidates](companies-contacts-job-orders-and-candidates.md), then use [Screens In-Depth](screens-in-depth.md) for navigation and reporting.
 
-## Changes to expect in 0.12.0
+## Current workflows
 
 * **Forms and dialogs:** refreshed styling and layouts across the main modules, login, installer and Career Portal. Use the labelled controls; positions can vary with screen width and local customisations.
 * **Rich text:** SunEditor replaces CKEditor for formatted content. Check the preview before sending an email or publishing a job description, especially when pasting formatted text or using older templates.
@@ -23,4 +23,4 @@ Home Hiring Overview counts submission, interview and placement status-change ev
 
 Job-order pipeline chart categories are cumulative and can overlap. They are not separate shares of a total. Use the pipeline table to inspect the individual candidates.
 
-For shipped changes and upgrade considerations, see the [0.12.0 release notes](https://github.com/opencats/OpenCATS/releases/tag/v0.12.0). Future roadmap items are not necessarily available in this release.
+For shipped changes and upgrade considerations, see the [0.13.1 release notes](https://github.com/opencats/OpenCATS/releases/tag/v0.13.1). Future roadmap items are not necessarily available in this release.
