@@ -89,7 +89,7 @@ For internal recruiting, all recruiting can be done by checking the “Internal 
 
 **Backup and restore:** Back up the MariaDB database, attachments, configuration and customisations, and test recovery regularly. CLI database and filesystem backups are the recommended operational approach; a GUI backup alone should not be assumed to cover everything. See [Backup, Restore, and Upgrade](../technical-configuration-options/opencats-backup-restore-and-upgrade-instructions-this-section-incomplete.md).
 
-**User access levels:** Administrators assign access levels that control actions within OpenCATS. Version 0.12.0 strengthens existing authorization checks and restricts CSV exports to Site Administrators. Ownership filters such as “Only My Candidates” are not a guarantee of record isolation. See [Access control lists](../technical-configuration-options/access-control-lists.md).
+**User access levels:** Administrators assign access levels that control actions within OpenCATS. Current releases strengthen existing authorization checks and restricts CSV exports to Site Administrators. Ownership filters such as “Only My Candidates” are not a guarantee of record isolation. See [Access control lists](../technical-configuration-options/access-control-lists.md).
 
 **Built in Emailing:** The email functionality within OpenCATS is substantial. Currently, OpenCATS can be used to send emails to candidates, clients, and contacts. It can also be used to notify of status changes and new applications, or anything you would like it to do. Templates can be set up and used and branding can be included.
 
