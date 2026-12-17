@@ -33,14 +33,14 @@ docker compose -f docker-compose-test.yml pull php
 docker compose -f docker-compose-test.yml up -d
 ```
 
-The test stack uses the prebuilt `opencats/php-base:8.4.27` image by default. To select the other 0.12.0 CI image, pull and start it with the same version value:
+The test stack uses the prebuilt `opencats/php-base:8.4.27` image by default. To select the other 0.13.1 CI image, pull and start it with the same version value:
 
 ```bash
 PHP_VERSION=8.5.12 docker compose -f docker-compose-test.yml pull php
 PHP_VERSION=8.5.12 docker compose -f docker-compose-test.yml up -d
 ```
 
-The repository also provides `./test/runLocalTests.sh` from the project root to run integration and Behat regressions. It recreates the Docker test environment and test volumes and restores the developer configuration afterward; run it only against disposable test data. Set `PHP_VERSION=8.5.12` when running it to select that image. Run unit tests separately as shown below. See the [versioned testing notes](https://github.com/opencats/OpenCATS/blob/v0.12.0/README-testing.md).
+The repository also provides `./test/runLocalTests.sh` from the project root to run integration and Behat regressions. It recreates the Docker test environment and test volumes and restores the developer configuration afterward; run it only against disposable test data. Set `PHP_VERSION=8.5.12` when running it to select that image. Run unit tests separately as shown below. See the [versioned testing notes](https://github.com/opencats/OpenCATS/blob/v0.13.1/README-testing.md).
 
 The test Docker setup uses two MariaDB 10.7 databases:
 
@@ -78,9 +78,9 @@ docker compose -f docker-compose-test.yml exec -T --workdir /var/www/public php 
 
 Current CI runs PHPUnit unit tests, Docker-backed PHPUnit integration tests, the default Behat suite, and the security Behat suite for both PHP 8.4.27 and PHP 8.5.12. CI also performs a PHP syntax check over `src/` and a Composer audit. The audit is currently non-blocking so legacy dependency advisories can be reviewed without stopping all builds.
 
-## Custom templates and extensions in 0.12.0
+## Custom templates and extensions in 0.13.1
 
-Preserve the Bootstrap markup, existing permission checks, CSRF handling and shared dialogs when changing templates. Rich-text fields now use `js/suneditor-manager.js` and locally bundled SunEditor. Chart rendering uses `lib/Charts.php`, `js/charts.js` and locally bundled Chart.js. Graph hooks receive structured chart data rather than Artichow objects. See the [chart migration notes](https://github.com/opencats/OpenCATS/blob/v0.12.0/docs/chart-migration.md) and [SunEditor notes](https://github.com/opencats/OpenCATS/blob/v0.12.0/js/suneditor/README.md) before adapting extensions.
+Preserve the Bootstrap markup, existing permission checks, CSRF handling and shared dialogs when changing templates. Rich-text fields now use `js/suneditor-manager.js` and locally bundled SunEditor. Chart rendering uses `lib/Charts.php`, `js/charts.js` and locally bundled Chart.js. Graph hooks receive structured chart data rather than Artichow objects. See the [chart migration notes](https://github.com/opencats/OpenCATS/blob/v0.13.1/docs/chart-migration.md) and [SunEditor notes](https://github.com/opencats/OpenCATS/blob/v0.13.1/js/suneditor/README.md) before adapting extensions.
 
 Read [CONTRIBUTING.md](https://github.com/opencats/OpenCATS/blob/master/CONTRIBUTING.md) and the [Modernisation & Contributor Roadmap](https://github.com/orgs/opencats/projects/2) before starting substantial work.
 
