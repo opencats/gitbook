@@ -97,10 +97,21 @@ A typical upgrade flow is:
    composer install --no-dev
    ```
 
-6. Remove `INSTALL_BLOCK` only when you are ready to run the installer/upgrade workflow.
-7. Visit the site in a browser and choose the existing installation/upgrade path if presented.
+6. Keep access restricted to trusted administrators. Use the authorised maintenance/upgrade workflow and retain `INSTALL_BLOCK` during normal operation.
+7. Follow the existing installation/upgrade prompts if required by the target release.
 8. After upgrade, confirm `INSTALL_BLOCK` exists.
 9. Test login, records, attachments, reports, search, email, and scheduled reminders.
+
+## Upgrading to 0.13.1
+
+Read the [0.13.1 release notes](https://github.com/opencats/OpenCATS/releases/tag/v0.13.1). Back up and test your installation before upgrading, and review the [security guidance](security.md).
+
+* Preserve your database settings and custom configuration, merging them carefully with the new release.
+* Review custom web server configuration against the [current attachment storage guidance](vital-security-restrict-access-to-upload-folders-.htaccess.md). Test authenticated attachment access and backups after deployment.
+* Review custom document-conversion and mail settings in `config.php`. Use trusted executable paths on the server.
+* Test normal recruiter and administrator workflows, including candidate access, CSV exports, attachments, and maintenance.
+
+For upgrades from versions older than 0.12.0, also review the historical migration notes below.
 
 ## Upgrading to 0.12.0
 
