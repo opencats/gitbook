@@ -1,6 +1,6 @@
 # Companies, contacts, job orders, and candidates
 
-These workflows apply to OpenCATS 0.12.0. Forms use Bootstrap 5.3, so positions may differ from older versions or custom themes. See [Using the software](README.md) for the main release changes.
+These workflows apply to OpenCATS 0.13.1. Forms use Bootstrap 5.3, so positions may differ from older versions or custom themes. See [Using the software](README.md) for the main release changes.
 
 ### Using OpenCATS-The building blocks: companies, contacts, job orders, and candidates
 
@@ -129,7 +129,7 @@ Note
 
 Make sure to Rate your candidates with the stars under **Match** on the bottom this screen. It will help with quick reference later on.
 
-## Current behavior notes for OpenCATS 0.12.0
+## Current behavior notes for OpenCATS 0.13.1
 
 Recent OpenCATS versions changed several day-to-day workflows:
 
