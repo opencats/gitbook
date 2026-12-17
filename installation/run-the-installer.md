@@ -14,7 +14,7 @@ For a server or VPS, use the hostname and path you configured.
 
 OpenCATS starts the installer when `INSTALL_BLOCK` is missing. If you are doing a first-time installation and the installer does not appear, check whether `INSTALL_BLOCK` exists in the OpenCATS directory and remove it only for the installation step.
 
-After installation or upgrade, confirm `INSTALL_BLOCK` exists again so the installer is not exposed.
+Restrict access to the installation during setup. After installation or upgrade, confirm `INSTALL_BLOCK` exists again. Keep it in place during normal operation and use the authorised administrator maintenance workflow.
 
 ## Database connectivity
 
@@ -59,7 +59,7 @@ This uses MySQL's `sys.list_drop()` function. Some shared-hosting accounts may n
 
 ## Resume indexing and document parsing
 
-OpenCATS can use external tools to extract text from uploaded resumes and documents. The installer may ask for paths to these tools. Typical Linux paths are:
+OpenCATS can use external tools to extract text from uploaded resumes and documents. Configure custom executable paths in `config.php` on the server as a trusted host administrator. The installer can enable or disable the configured utilities. Typical Linux paths are:
 
 ```text
 /usr/bin/antiword
@@ -103,7 +103,7 @@ For a new installation, the default login is:
 admin / cats
 ```
 
-OpenCATS 0.12.0 requires the default administrator password to be changed after login. Complete that step before using the application.
+OpenCATS requires the default administrator password to be changed after login. Complete that step before using the application.
 
 ## Post-install checklist
 
@@ -112,7 +112,7 @@ After clicking `Start OpenCATS` and logging in:
 * Change the default administrator password.
 * Confirm `INSTALL_BLOCK` exists.
 * Confirm `attachments/`, `upload/`, and `temp/` permissions are no broader than necessary.
-* Configure upload-directory execution restrictions before exposing the career portal or accepting uploads.
+* Deny direct HTTP access to attachment and upload storage before exposing the application or Career Portal.
 * Configure mail and scheduled reminders if needed.
 * Take an initial CLI database and attachments backup.
 
